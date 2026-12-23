@@ -71,3 +71,7 @@ node tests/test.cjs
 ## 移除
 
 在 `chrome://extensions` 移除 CoinClock 即可，本機設定與紀錄會一併清除。
+
+## 授權
+
+本專案採用 [MIT 授權條款](LICENSE)。
