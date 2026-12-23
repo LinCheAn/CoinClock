@@ -19,7 +19,7 @@
 2. 在 Chrome 開啟 `chrome://extensions`，打開「開發人員模式」。
 3. 按「載入未封裝項目」，選擇解壓縮後的 `Extension` 資料夾。
 
-也可以 clone 這個 repo，直接載入 `work/standalone/Extension`。請只在一個 Chrome 設定檔啟用。
+也可以 clone 這個 repo，直接載入根目錄的 `Extension` 資料夾。請只在一個 Chrome 設定檔啟用。
 
 ## 使用
 
@@ -49,12 +49,11 @@
 
 ## 測試
 
-需要 Node.js，不必安裝其他套件：
+需要 Node.js，不必安裝其他套件。在根目錄執行：
 
 ```bash
-cd work/standalone
-node schedule.cjs
-node test.cjs
+node tests/schedule.cjs
+node tests/test.cjs
 ```
 
 測試使用模擬的 Chrome API 與網頁，不會連線到蝦皮。
@@ -63,12 +62,11 @@ node test.cjs
 
 | 路徑 | 內容 |
 | --- | --- |
-| `work/standalone/` | 目前版本 2.0，獨立的 Chrome 擴充功能 |
-| `outputs/` | 2.0 的安裝壓縮檔 |
-| `work/` 的其他檔案 | 舊版 1.x，macOS 選單列 App（Swift）與開發過程檔案 |
-| `legacy-0.1/` | 最早的 Electron 測試版 |
+| `Extension/` | Chrome 擴充功能原始碼 |
+| `tests/` | 自動測試 |
+| `outputs/` | 安裝壓縮檔 |
 
-一般使用只需要 2.0，舊版僅供參考。
+舊版（0.1 Electron 版與 1.x macOS App）已移除，可在 [`archive-legacy`](https://github.com/LinCheAn/CoinClock/tree/archive-legacy) 標籤查看。
 
 ## 移除
 

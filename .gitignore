@@ -2,16 +2,10 @@
 .DS_Store
 *.textClipping
 
-# Dependencies
+# Dependencies and logs
 node_modules/
-
-# Build output and caches
-work/cache/
-work/probe
-*.app/
-*.disabled/
-dist/
-legacy-0.1/work/bins/
-
-# Logs (contain local paths)
 *.log
+
+# Local leftovers of old versions (see tag archive-legacy)
+/work/
+/legacy-0.1/
