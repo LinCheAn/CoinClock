@@ -1,0 +1,21 @@
+import 00:01 7 2026-12-22
+PASS paused
+PASS early
+PASS on time
+PASS same day
+PASS wake
+PASS roundtrip
+PASS read only
+PASS one click
+PASS expired
+PASS run claim,allow,done 1 clicks
+PASS test claim,ready 0 clicks
+PASS run claim,done 0 clicks
+PASS run claim,verify 0 clicks
+PASS run claim,login 0 clicks
+PASS run claim 0 clicks
+PASS run normal page 0 clicks
+PASS [] true 0
+PASS [ { incognito: true } ] true 0
+PASS [ { id: 4 } ] false 0
+PASS [ { id: 2 }, { id: 4, focused: true } ] true 1

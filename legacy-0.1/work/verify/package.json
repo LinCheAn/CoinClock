@@ -1,0 +1,8 @@
+{
+  "name": "coinclock",
+  "version": "0.1.0",
+  "main": "index.js",
+  "author": "CoinClock",
+  "license": "ISC",
+  "description": "CoinClock"
+}

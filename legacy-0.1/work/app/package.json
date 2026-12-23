@@ -1,0 +1,22 @@
+{
+  "name": "coinclock",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "CoinClock",
+  "license": "ISC",
+  "description": "CoinClock",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "local.coinclock.desktop",
+    "productName": "CoinClock",
+    "mac": {}
+  }
+}

@@ -1,0 +1,1 @@
+頁面顯示已簽到 /shopee-coins clicked=true

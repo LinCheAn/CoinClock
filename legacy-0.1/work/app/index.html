@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-TW"><meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'unsafe-inline'"><title>CoinClock</title>
+<style>
+body{background:#faf7f1;color:#233935;font:14px system-ui;margin:26px}
+header,section{display:flex;align-items:center;justify-content:space-between}
+strong{font-size:18px}small{color:#ab411c;font-weight:bold}
+article{background:#16483e;color:white;border-radius:20px;padding:20px;margin:18px 0}
+input{font:bold 30px system-ui;background:transparent;color:white;border:0;color-scheme:dark}
+button{background:#fff;border:1px solid #ddd8ce;border-radius:10px;color:inherit;padding:10px 14px;font-weight:bold;cursor:pointer}
+article button{color:#163d35;background:#ffbc82;border:none}
+#off{background:transparent;color:white}
+p{line-height:1.6;color:#596963}#logs{height:95px;overflow:auto;font-size:13px;line-height:2}button:disabled{opacity:.5}
+</style>
+<header><strong>◷ CoinClock</strong><small id="status"></small></header>
+<p>先登入蝦皮，再關閉登入視窗。自動操作可能違反蝦皮條款，帳號有遭凍結的風險。</p>
+<section><button id="login">開啟蝦皮登入</button><button id="run">立即簽到</button></section>
+<article>每日簽到 · 電腦當地時間<section><input type="time" id="time" required><button id="save">儲存並啟用</button><button id="off">停用</button></section></article>
+<strong>最近紀錄</strong><div id="logs"></div>
+<section><p>關閉視窗後繼續執行<br>結束程式會暫停排程</p><button id="quit">結束程式</button></section>
+<script src="ui.js"></script></html>

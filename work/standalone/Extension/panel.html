@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-Hant"><meta charset="UTF-8"><title>CoinClock 蝦幣簽到</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:370px;background:#faf8f3;color:#173b35;padding:20px;font:14px system-ui}
+header,section,label{display:flex;align-items:center;gap:9px}h1{font-size:20px;margin:0}header span{margin-left:auto}article{background:#104c42;color:white;border-radius:16px;padding:16px;margin:14px 0}article section{justify-content:space-between;margin:10px 0}input{accent-color:#e19036}input[type=time]{font:bold 23px system-ui;color:white;background:transparent;color-scheme:dark;border:0}button{border:1px solid #d9ded9;border-radius:9px;padding:9px 11px;background:white;color:#16483e;cursor:pointer;font:bold 13px system-ui}button:hover{background:#fbe5c3}button:disabled{opacity:.55}#save{background:#ffca78;border:0}small{font-size:12px}a{color:#106257}h2{font-size:14px;margin:17px 0 5px}#logs{max-height:160px;overflow:auto}p{font-size:13px;padding:7px 0;border-bottom:1px solid #deded6;margin:0}time{color:#65716c;margin-right:10px;font-variant-numeric:tabular-nums}footer{font-size:12px;margin-top:12px;color:#586861}
+</style>
+<header><img src="icon.png" width="36" alt=""><h1>CoinClock</h1><span id="status"></span></header>
+<article><label><input type="checkbox" id="on">每日背景簽到</label><section><input type="time" required id="time" aria-label="每日時間"><button id="save">儲存設定</button></section><small id="next"></small></article>
+<section><button id="test">唯讀測試</button><button id="run">立即簽到</button><a target="_blank" rel="noopener" href="https://shopee.tw/shopee-coins">開啟蝦皮 ↗</a></section>
+<div id="result" role="status"></div><h2>最近紀錄</h2><div id="logs"></div>
+<footer>Chrome 關閉時，於當天再開啟一般視窗後補簽。遇到驗證請自行處理。自動操作可能有帳號風險。</footer>
+<script src="panel.js"></script></html>

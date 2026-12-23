@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "CoinClock 蝦幣簽到",
+  "version": "2.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtuQ7I42+kvqL5JPYqWISW3Ite6frBSx0bTDYLEkKCdlueoJ5hxS/EeRvOKbPk49NQfgMKyLkkjglxQ2CC2sjhZh/RtoJdxuikymG0fDKYCWv0X56/r2KR/q6X6PRdMlnsitCTvlLISovxQIIyqCAS/r29Gn+CqRyPkpIFtOt4g4sC/ByvC3z7PQpy4ks5D/IRCyjqhBTX3dgNxQElhIV4iv2i7acMUP4PSwfu2jd1BXVAkCvf6YLtHz4a1GTZMXQG7utWKGyj8QE+dXuFKdSoXF0GHpa0Z48xySg179K4JkQ4JtHtQrwAovBzdgoY3vCuZibUU2FZeksdE48WkNBmQIDAQAB",
+  "permissions": [
+    "alarms",
+    "storage",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "bridge.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://shopee.tw/shopee-coins*"
+      ],
+      "js": [
+        "inspect.js",
+        "page.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "panel.html",
+    "default_title": "CoinClock"
+  },
+  "options_page": "panel.html",
+  "icons": {
+    "128": "icon.png"
+  }
+}

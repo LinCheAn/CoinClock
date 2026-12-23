@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+*.textClipping
+
+# Dependencies
+node_modules/
+
+# Build output and caches
+work/cache/
+work/probe
+*.app/
+*.disabled/
+dist/
+legacy-0.1/work/bins/
+
+# Logs (contain local paths)
+*.log
